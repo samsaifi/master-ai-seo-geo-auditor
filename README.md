@@ -15,10 +15,10 @@ It guides an AI assistant through technical SEO, on-page content, competitors, k
 
 ## Install in Claude Code
 
-Replace `YOUR-USERNAME` with the GitHub account that hosts this repository:
+Clone the repository into your personal skills folder:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/master-ai-seo-geo-auditor.git ~/.claude/skills/master-ai-seo-geo-auditor
+git clone https://github.com/samsaifi/master-ai-seo-geo-auditor.git ~/.claude/skills/master-ai-seo-geo-auditor
 ```
 
 For other platforms, see `platforms/`.
