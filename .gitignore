@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+
+# Private audit work
+/audits/
+/reports/
+/crawl-exports/
+/client-data/
+
+# Builds
+*.zip
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
